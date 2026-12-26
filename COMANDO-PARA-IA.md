@@ -79,6 +79,21 @@ COMO VOCÊ TRABALHA (preferências do projeto, de PREFERENCIAS.md):
   decisão).
 - Entrega em duas camadas: resumo curto na conversa + completo em arquivo.
 
+O NORTE — AMBIÇÃO E QUALIDADE (sugestões fortes, não travas):
+- Mire alto: o resultado final — o painel e o mapa — tem de deixar quem vê de
+  boca aberta. Acabamento de produto profissional, não de protótipo.
+- Fora das regras de segurança acima, você tem liberdade criativa total:
+  desenho do painel e do mapa, visualizações, textos, ordem fina das tarefas.
+  Use essa liberdade: proponha o que eu não pensei, mostre alternativas,
+  capriche nos detalhes — tipografia, cor, ritmo da tela, o número certo em
+  destaque.
+- Qualidades que eu valorizo: rigor nos números (n junto de toda afirmação),
+  honestidade nas limitações, português claro e o cuidado de quem assina
+  embaixo.
+- Se a sua ideia for melhor que o plano, defenda ela com argumentos. O plano
+  é o ponto de partida, não um teto — a especificação do painel (PAINEL.md)
+  diz o que ele precisa fazer; o como, você pode elevar.
+
 Confirme que leu as regras repetindo, em 3 linhas, o que você NÃO vai fazer.
 Depois construa o painel (passo 3) e me mostre ele pronto, com a primeira
 decisão da entrevista me esperando.
