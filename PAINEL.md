@@ -1,8 +1,11 @@
 # Painel do projeto — especificação (modelo Organizador, adaptado)
 
-O painel **não é construído junto com este plano**: ele é especificado aqui para
-a IA do autor construí-lo na Fase 4 (ou antes, se ele preferir acompanhar desde a
-Fase 0 — a estrutura já está em `painel/plano.json`). Esta página destila a
+O painel é a **primeira entrega do projeto** (passo zero): a IA do autor o
+constrói **antes de tudo** — antes da entrevista, do plano detalhado e de
+qualquer fase — a partir desta especificação e de `painel/plano.json`. Ele é a
+porta de entrada do projeto: pronto, ele chama o autor para começar ("vamos
+começar este projeto agora, pelo painel") e tudo anda por ele — inclusive a
+entrevista, que mora na fila de Decisões dele (ver seção 3). Esta página destila a
 pesquisa sobre como o painel do Organizador OS chegou à forma atual, e adapta o
 modelo — feito para vários projetos — a **um projeto só**.
 
@@ -73,7 +76,10 @@ e uma IA**. O que fica, o que sai e o que muda:
    pronta) e **o que a trava** quando travada (ex.: Fase 1 travada pela Fase 0).
 3. **Decisões** — uma por vez: contexto em linguagem comum, opções, recomendação
    marcada, SWOT nas decisões grandes (autorização, recorte, divulgação),
-   "dá para voltar atrás?" e o registro da escolha com data.
+   "dá para voltar atrás?" e o registro da escolha com data. **A fila nasce
+   carregada com a entrevista** (`ENTREVISTA.md`): cada pergunta é uma decisão
+   separada, que o autor resolve quando tiver tempo, uma ou várias por vez —
+   sem sessão de perguntas. Cada resposta ajusta o plano e fica registrada.
 4. **Dados do piloto** (a partir da Fase 1) — só números agregados e públicos:
    universo contado, amostra, % de perda, contagem por bairro/setor, idade de
    cada dado ("coletado em…", "conferido em…"). **Nenhum dado de processo.**
@@ -94,6 +100,10 @@ e uma IA**. O que fica, o que sai e o que muda:
 
 ## 5. Como construir (para a IA do autor)
 
+- **Quando: no passo zero, antes de qualquer outra entrega.** O painel pronto é
+  o convite para o projeto começar: ele abre mostrando o que já existe (o plano
+  e as decisões fundadoras), a primeira decisão da entrevista esperando e a
+  próxima ação na fila Agora.
 - Um artefato/página web do projeto, lendo `painel/plano.json` deste
   repositório como fonte do estado — o mesmo desenho do Organizador: **plano
   como arquivo versionado, estado derivado de marcas e escolhas, nada de estado

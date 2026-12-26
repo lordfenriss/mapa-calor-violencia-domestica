@@ -1,9 +1,13 @@
 # Entrevista — o que a IA precisa saber antes de executar
 
-A IA conduz esta entrevista **antes** de qualquer acesso ao sistema, uma pergunta
-por vez, em opções quando a resposta for fechável (ver `PREFERENCIAS.md`).
-Ela não pergunta o que consegue descobrir sozinha no sistema ou em fonte pública,
-e registra cada resposta no plano do projeto (nunca dado de processo aqui).
+Esta entrevista **mora no painel do projeto**: a IA carrega as perguntas na fila
+de **Decisões** do painel como decisões separadas, uma por vez, cada uma com
+contexto curto, opções e recomendação marcada (ver `PAINEL.md` e
+`PREFERENCIAS.md`). Não é uma sessão de perguntas — o autor responde quando
+tiver tempo, uma ou várias por vez, e cada resposta vira decisão registrada com
+data no plano do projeto (nunca dado de processo aqui). A entrevista acontece
+**antes** de qualquer acesso ao sistema. A IA não pergunta o que consegue
+descobrir sozinha no sistema ou em fonte pública.
 
 ## Bloco 1 — Governança (trava a Fase 0)
 
