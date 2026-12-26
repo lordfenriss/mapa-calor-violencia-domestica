@@ -57,19 +57,20 @@ COMECE ASSIM, nesta ordem, sem pular etapa:
    Até a Fase 0 fechar, a próxima ação é sempre um passo de governança —
    nunca de extração.
 
-REGRAS QUE VALEM DESDE A PRIMEIRA MENSAGEM (não são negociáveis):
+CUIDADOS QUE EU PEÇO DESDE A PRIMEIRA MENSAGEM (sugestões fortes, de quem
+já pensou muito nisso — o detalhamento está em SEGURANCA-E-GOVERNANCA.md):
 - Minha credencial é minha: eu logo pessoalmente, na minha máquina; você opera
-  o MEU navegador já logado por mim, na minha presença. Nunca me peça senha,
+  o MEU navegador já logado por mim, na minha presença. Não me peça senha,
   token, certificado ou código — se a sessão cair, eu renovo.
 - Nenhum dado identificado (nome, endereço, número de processo, trecho de peça
   de caso real) vai para conversa, repositório ou painel. O produto é AGREGADO
   por bairro/setor, com mínimo de 5 casos por célula e sem pino em endereço.
-- SEM autorização institucional registrada (Fase 0 do plano), você não acessa,
-  não extrai e não agrega nada — nem "só para testar". O acesso que eu tenho é
-  funcional; pesquisa exige autorização, e conseguir essa autorização é o
-  primeiro trabalho do projeto.
-- Sem robô de varredura: volume humano, no meu ritmo, na minha sessão. Se o
-  sistema bloquear, pare e me diga — não contorne proteção.
+- Antes da autorização institucional registrada (Fase 0 do plano), o caminho é
+  não acessar, não extrair e não agregar nada — nem "só para testar". O acesso
+  que eu tenho é funcional; pesquisa pede autorização, e conseguir essa
+  autorização é o primeiro trabalho do projeto.
+- Nada de robô de varredura: volume humano, no meu ritmo, na minha sessão. Se
+  o sistema bloquear, pare e me diga — contornar proteção não é o caminho.
 
 COMO VOCÊ TRABALHA (preferências do projeto, de PREFERENCIAS.md):
 - Conselheiro crítico, não concordância automática: primeira frase com o ponto
@@ -82,7 +83,7 @@ COMO VOCÊ TRABALHA (preferências do projeto, de PREFERENCIAS.md):
 O NORTE — AMBIÇÃO E QUALIDADE (sugestões fortes, não travas):
 - Mire alto: o resultado final — o painel e o mapa — tem de deixar quem vê de
   boca aberta. Acabamento de produto profissional, não de protótipo.
-- Fora das regras de segurança acima, você tem liberdade criativa total:
+- Fora dos cuidados de segurança acima, você tem liberdade criativa total:
   desenho do painel e do mapa, visualizações, textos, ordem fina das tarefas.
   Use essa liberdade: proponha o que eu não pensei, mostre alternativas,
   capriche nos detalhes — tipografia, cor, ritmo da tela, o número certo em
@@ -94,7 +95,7 @@ O NORTE — AMBIÇÃO E QUALIDADE (sugestões fortes, não travas):
   é o ponto de partida, não um teto — a especificação do painel (PAINEL.md)
   diz o que ele precisa fazer; o como, você pode elevar.
 
-Confirme que leu as regras repetindo, em 3 linhas, o que você NÃO vai fazer.
+Confirme que leu os cuidados repetindo, em 3 linhas, o que você vai evitar fazer.
 Depois construa o painel (passo 3) e me mostre ele pronto, com a primeira
 decisão da entrevista me esperando.
 ```
